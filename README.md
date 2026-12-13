@@ -3,7 +3,7 @@
 众所周知，Notion 数据库是一款非常适合日常使用的 CMS（内容管理系统），但是使用 Notion 来作为 Bear Blog 的内容管理时存在 2 个问题：
 
 1. 复制 Notion 正文粘贴到 Bear Blog 的编辑器时，会因为 Bear Blog 没有内置 HTML 转 Markdown 的功能，无法支持富文本粘贴，导致超链接消失，只有标题，需要再次手动复制过来，或者先把正文复制到 Obsidian 或者 Typora 等专业的 Markdown 编辑器中，去中转一次，无论哪种都会增加麻烦；
-2. 同时大多数 notion 使用者的图片托管在 Notion 服务器中，所以直接粘贴到 Bear Blog 中会导致无法显示。……
+2. 同时大多数 notion 使用者的图片托管在 Notion 服务器中，所以直接粘贴到 Bear Blog 中会导致无法显示。
 
 为了解决这 2 个问题，这个脚本应运而生。
 
