@@ -9,8 +9,6 @@
 
 该脚本使用 macOS 快捷指令，把 Notion 正文转成适合粘贴到 Bear Blog 的 Markdown。对于超链接，脚本会使用 Notion 已显示的书签标题，没有标题的书签则用网址作为链接文字；对于图片，脚本会自动把 Notion 正文中的图片上传到 PicGo 的默认图床，把正文里的图片地址换成图床直链，返回剪贴板中。最终只需要手动粘贴到 Bear Blog，或者其他任何不支持 HTML 富文本转换的编辑器中。
 
-**当前版本需要 Notion API，纯文字文章也一样。** 
-
 ## 使用步骤：
 
 ### 一、配置 Notion
@@ -19,7 +17,7 @@
 2. 在集成的 **Configuration** 中启用 **Read content**，复制 **Internal Integration Secret**。
 3. 打开一篇测试文章，从右上角的「•••」菜单找到 **Connections → Add connections**（界面也可能直接显示 **Add connections**），选中刚建的集成。
 
-### 二、配置 PicGo（有 Notion 图片时）
+### 二、配置 PicGo
 
 1. 安装并打开 PicGo，把你要用的图床设为默认图床。先在 PicGo 里上传一张测试图，确认返回的是可在浏览器中直接打开的 HTTPS 图片地址。
 2. 在 PicGo 的设置中开启 **PicGo Server**，监听地址使用默认的 `127.0.0.1`，端口 `36677`。导出含 Notion 图片的文章时，让 PicGo 保持运行。
